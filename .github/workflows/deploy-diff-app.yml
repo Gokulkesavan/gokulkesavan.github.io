@@ -1,4 +1,5 @@
 name: Deploy Git Diff app to custom domain
+# Rebuild source after the /diff asset-base correction.
 
 on:
   push:
