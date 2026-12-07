@@ -1,0 +1,71 @@
+name: Deploy Git Diff app to custom domain
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-diff-app
+  cancel-in-progress: true
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out portfolio website
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check out Git Diff source
+        uses: actions/checkout@v4
+        with:
+          repository: Gokulkesavan/diff
+          ref: main
+          path: diff-source
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: diff-source/package-lock.json
+
+      - name: Install dependencies
+        working-directory: diff-source
+        run: npm ci
+
+      - name: Build production app
+        working-directory: diff-source
+        run: npm run build
+
+      - name: Verify production output
+        run: |
+          test -s diff-source/dist/index.html
+          test -d diff-source/dist/assets
+          grep -q '/diff/assets/' diff-source/dist/index.html
+
+      - name: Publish app under /diff/
+        run: |
+          rm -rf diff
+          mkdir -p diff
+          cp -a diff-source/dist/. diff/
+
+      - name: Commit updated app files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A diff/
+          if git diff --cached --quiet; then
+            echo "The deployed app is already up to date."
+            exit 0
+          fi
+          git commit -m "Deploy Git Diff app to /diff"
+          git push origin HEAD:main
