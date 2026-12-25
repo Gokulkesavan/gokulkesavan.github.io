@@ -90,9 +90,9 @@ window.SITE = {
       period: "10/2022 – 02/2023",
       bullets: [
         "Part of global RCE team managing international toll-free and GSIP voice services in 24x7 environment.",
-        "Resolved customer incidents using NOAS and Meta SBC within strict SLA windows.",
+        "Resolved customer incidents using NOAS and Meta SBC within strict SLA window.",
         "Leveraged Empirix, RADCOM, and Nagios for proactive monitoring and incident detection.",
-        "Coordinated with L3 and vendor teams - escalating complex technical issues for resolution."
+        "Coordinated with L3 and vendor teams - escalating complex technical issues for faster  resolution."
       ] },
     { role: "Voice Config Specialist",
       company: "Liquid Intelligent Technologies · Pune, IN",
