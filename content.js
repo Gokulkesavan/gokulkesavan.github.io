@@ -15,7 +15,7 @@ window.SITE = {
   /* ---- Browser tab title + search-engine description ---- */
   meta: {
     title: "Voice Core Engineer | SIP & SBCs | Kesavagokul R",
-    description: "VoIP and voice-core engineer with 10+ years of experience in SIP/RTP, SBCs, IMS, NSS/OSS functions, TLS signalling, Linux and cloud deployments."
+    description: "VoIP and voice-core engineer with 10+ years of experience in SIP/RTP, SBCs, IMS, NSS/OSS functions, Linux and cloud deployments."
   },
 
   /* ---- Personal details (reused in header, hero, contact, footer) ---- */
