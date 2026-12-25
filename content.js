@@ -25,7 +25,7 @@ window.SITE = {
     location: "Chennai, India",                  // footer
     locationFull: "Chennai, Tamil Nadu, India",  // hero
     email: "info@kesavagokul.com",
-    phone: "+91 98941 89150",
+    phone: "+91 9894189150",
     linkedin: "https://www.linkedin.com/in/kesavagokul-r-75803b95/",
     github: "https://github.com/gokulkesavan"
   },
