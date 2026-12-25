@@ -78,11 +78,11 @@ window.SITE = {
       company: "Lyca Mobile · Chennai, IN",
       period: "03/2023 – Present",
       bullets: [
-        "Provisioned, maintained P2P IPSec tunnel for securing control & media plane traffic over public internet",
-        "Managed fault management operations for MVNO network - driving incident resolution and service quality.",
-        "Planned, deployed, and maintained Oracle B2BUA SBCs (6350) - owning version upgrades and security patch management.",
-        "Creating & Reviewing network architecture documentation (HLD/LLD) using Visio - enabling cross-functional alignment.",
-        "Maintained Lawful Interception system by Nexburg for LM Switerland.",
+        "Planned, deployed, and maintained COTS Oracle SBCs 6350 - a highly available IPX border connecting all our inter-connects",
+        "Provisioned and maintained IPSec/VPN tunnel for remote endpoints over untrusted network - securing control & media plane",
+        "Implemented SIP on TLS and SRTP on DTLS for access networks - providing encryption, integrity, and authentication",
+        "Scoping, Authoring & Governing architecture artifacts (HLD/LLD) - driving cross-functional alignment and sign-off.",
+        "Technical coordinator and Liaison for Lawful Interception systems by Nexburg for LM Switerland and regulatory body.",
         "Acted as change owner for the controlled changes in the network - allowing smoother rollout and rollback."
       ] },
     { role: "Technical Delivery Professional",
